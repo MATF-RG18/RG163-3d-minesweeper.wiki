@@ -1,0 +1,1 @@
+Welcome to the RG163-3d-minesweeper wiki!
